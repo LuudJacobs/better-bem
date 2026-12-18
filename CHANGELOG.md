@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+- Update `@babel/cli` and refresh the lockfile to resolve advisories in `brace-expansion`, `minimatch` and `semver`
+- Publish to npm from GitHub Actions with trusted publishing on a version tag
+- Unit tests
+
 ## [2.0.4] - 2026-08-20
 
 ### Added
