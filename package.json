@@ -12,9 +12,10 @@
     "CHANGELOG.md"
   ],
   "scripts": {
-    "test": "echo \"lol 🤣\" && exit 0",
+    "test": "node --test",
     "build": "babel src --out-dir dist",
-    "prepare": "npm run build"
+    "prepare": "npm run build",
+    "pretest": "npm run build"
   },
   "repository": {
     "type": "git",
