@@ -34,7 +34,7 @@
   },
   "homepage": "https://github.com/LuudJacobs/better-bem#readme",
   "devDependencies": {
-    "@babel/cli": "^8.0.4",
+    "@babel/cli": "^8.1.8",
     "@babel/core": "^8.0.1",
     "@babel/preset-env": "^8.0.2"
   },
