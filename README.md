@@ -139,8 +139,8 @@ See [ClassName parameter usage](#ClassName-parameter-usage) for more details.
 | :--- | :--- | :--- |
 | `"foobar"` | `"foobar"` | `"--foobar"` |
 | `"foo bar"` | `"foo bar"` | `"--foo"`, `"--bar"` |
-| `{ foo: true, bar: 0, prop: "value" }` | `"foo mod"` | `"--foo"`, `"--bar-0"`, `"--prop-value"` |
-| `[ "foo bar", { prop: "value" } ]` | `"foo bar mod"` | `"--foo"`, `"--bar"`, `"--prop-value"` |
+| `{ foo: true, bar: 0, prop: "value" }` | `"foo bar prop"` | `"--foo"`, `"--bar-0"`, `"--prop-value"` |
+| `[ "foo bar", { prop: "value" } ]` | `"foo bar prop"` | `"--foo"`, `"--bar"`, `"--prop-value"` |
 
 
 ## Examples
@@ -156,7 +156,7 @@ console.log(title.cn); // "header__text header__title"
 
 const blueTitle = title.mod({ color: 'blue' });
 console.log(blueTitle.cn);
-// "header__text header__text--color-blue header__title header__title--color-blue"
+// "header__text header__title header__text--color-blue header__title--color-blue"
 
 const emphasizedText = blueTitle.el('emp').mod('bold');
 console.log(emphasizedText.cn);
