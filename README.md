@@ -1,10 +1,8 @@
-# better-BEM 2.x
+# better-BEM 2.0.4
 
 better-BEM is a dynamic classname generator using [BEM methodology](https://en.bem.info/methodology/quick-start/) (`.block__element--modifier`) which supports [CSS Modules](https://github.com/css-modules/css-modules). better-BEM is [chainable](#Chaining-and-modifier-inheritance) and allows [modifier inheritance](#Chaining-and-modifier-inheritance). **Disclaimer:** In contrast to what the package name suggests, better-BEM _might not actually be better_ than other packages handling BEM classname generation. It definitely is better than better-BEM 1.x.
 
-## Getting Started
-
-### Installing
+## Installation
 
 ```shell
 # install
@@ -219,22 +217,13 @@ console.log(customGlue.cn); // "element_child element_child-color--blue"
 * [array-flatten](https://github.com/blakeembrey/array-flatten)
 
 
-## Versioning
-
-better-BEM uses [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/LuudJacobs/better-bem/tags).
-
-See [CHANGELOG.md](https://github.com/LuudJacobs/better-bem/blob/master/CHANGELOG.md) for notable changes.
-
-
 ## Authors
 
 * **Luud Jacobs** [GitHub](https://github.com/LuudJacobs) - [Website](https://luud.dev)
 
 
-## License
+## Links
 
-This project is licensed under the ISC License - see the [LICENSE](https://github.com/LuudJacobs/better-bem/blob/master/LICENSE) file for details
-
-## Related
+[License](https://github.com/LuudJacobs/better-bem/blob/master/LICENSE) • [Changelog](https://github.com/LuudJacobs/better-bem/blob/master/CHANGELOG.md)
 
 * [React-Better-BEM](https://github.com/LuudJacobs/React-Better-BEM) - React component using better-BEM
